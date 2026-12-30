@@ -1,0 +1,27 @@
+# Public history: four emigrant families of the 1840s.
+id: atlantic
+title: Four Atlantic crossings
+subtitle: Emigrant families of the 1840s
+caption: >-
+  Where four well-known families left and where they settled: Andrew Carnegie, John Muir,
+  Levi Strauss and the Kennedys. The date of Patrick Kennedy’s crossing is reported, not
+  recorded, so his line is dashed. Arrows join places; they are not sailing routes.
+page: letter
+orientation: landscape
+places:
+  - {id: dunfermline, name: Dunfermline, lon: -3.459, lat: 56.072, note: "Carnegie, left 1848"}
+  - {id: dunbar, name: Dunbar, lon: -2.514, lat: 56.001, note: "Muir, left 1849"}
+  - {id: buttenheim, name: Buttenheim, lon: 11.030, lat: 49.804, note: "Strauss, left 1847"}
+  - {id: dunganstown, name: Dunganstown, lon: -6.981, lat: 52.345, note: "Kennedy, left c. 1849", status: reported}
+  - {id: pittsburgh, name: Pittsburgh, lon: -79.996, lat: 40.441, note: "Carnegie"}
+  - {id: portage, name: Portage, lon: -89.463, lat: 43.539, note: "Muir"}
+  - {id: newyork, name: New York, lon: -74.006, lat: 40.714, note: "Strauss"}
+  - {id: boston, name: Boston, lon: -71.060, lat: 42.358, note: "Kennedy"}
+journeys:
+  - {from: dunfermline, to: pittsburgh, status: documented}
+  - {from: dunbar, to: portage, status: documented}
+  - {from: buttenheim, to: newyork, status: documented}
+  - {from: dunganstown, to: boston, status: reported}
+extent: {bounds: [-92, 34, 16, 60]}
+projection: laea
+context: {density: 0.6}

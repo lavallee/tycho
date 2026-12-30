@@ -1,0 +1,60 @@
+{
+ "hodgenville": {
+  "name": "Hodgenville",
+  "lon": -85.74,
+  "lat": 37.574,
+  "note": "b. 1809, nearby",
+  "precision": "settlement",
+  "evidence": "Abraham Lincoln, autobiographical sketches, 1859 and 1860"
+ },
+ "lincolncity": {
+  "name": "Little Pigeon Creek",
+  "lon": -86.999,
+  "lat": 38.121,
+  "note": "1816–1830",
+  "precision": "settlement",
+  "evidence": "Abraham Lincoln, autobiographical sketches, 1859 and 1860"
+ },
+ "decatur": {
+  "name": "Decatur",
+  "lon": -88.955,
+  "lat": 39.84,
+  "note": "farm to the west, 1830",
+  "evidence": "Abraham Lincoln, autobiographical sketches, 1859 and 1860",
+  "precision": "settlement"
+ },
+ "newsalem": {
+  "name": "New Salem",
+  "lon": -89.844,
+  "lat": 39.978,
+  "note": "1831–1837",
+  "evidence": "Abraham Lincoln, autobiographical sketches, 1859 and 1860",
+  "precision": "settlement"
+ },
+ "springfield": {
+  "name": "Springfield",
+  "lon": -89.644,
+  "lat": 39.802,
+  "note": "1837–1861",
+  "evidence": "Abraham Lincoln, autobiographical sketches, 1859 and 1860",
+  "precision": "settlement"
+ },
+ "elizabethtown": {
+  "name": "Elizabethtown",
+  "lon": -85.859,
+  "lat": 37.694,
+  "role": "secondary",
+  "note": "parents m. 1806",
+  "precision": "settlement",
+  "evidence": ""
+ },
+ "vandalia": {
+  "name": "Vandalia",
+  "lon": -89.094,
+  "lat": 38.961,
+  "role": "secondary",
+  "note": "legislature, 1834–1839",
+  "precision": "settlement",
+  "evidence": ""
+ }
+}

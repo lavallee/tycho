@@ -1,0 +1,706 @@
+{
+ "format": "tycho-gazetteer/1",
+ "source": {
+  "file": "examples/data/bach.mentions.json",
+  "title": "The Bach family",
+  "privacy": {
+   "living_included": false,
+   "people_excluded": 0
+  }
+ },
+ "status_meaning": {
+  "documented": "Family place; the person's link in the tree is documented",
+  "reported": "Family place; the person's link is probable or inferred",
+  "candidate": "Family place; the link is a candidate or compiled only"
+ },
+ "stats": {
+  "place_strings": 9,
+  "resolved_strings": 9,
+  "mentions": 13,
+  "mentions_placed": 13,
+  "places": 8,
+  "by_method": {
+   "same-name-qualified": 1,
+   "unique": 4,
+   "family-cluster": 3,
+   "override": 1
+  },
+  "by_precision": {
+   "settlement": 8
+  },
+  "gazetteer_layers": [
+   "gn_CA",
+   "gn_DE",
+   "gn_FR",
+   "gn_GB",
+   "gn_IE",
+   "gn_NL",
+   "gn_UA",
+   "gn_US",
+   "ie_parishes",
+   "ie_townlands",
+   "towns",
+   "counties_us"
+  ]
+ },
+ "data": [
+  {
+   "layer": "counties_us",
+   "file": "naturalearth/ne_10m_admin_2_counties.zip",
+   "members": [],
+   "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_2_counties.zip",
+   "sha256": "ecd4881eb618ab623d522f25ab16efe7c984b35890586b5f5646df020d2ab2be",
+   "source": "Natural Earth",
+   "licence": "public domain",
+   "terms": "https://www.naturalearthdata.com/about/terms-of-use/"
+  },
+  {
+   "layer": "gn_CA",
+   "file": "geonames/CA.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/CA.zip",
+   "sha256": "5425565bab82e7e464fc983f7bdb3ad416a16c47e5d029ba368ab4ba50363efe",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "gn_DE",
+   "file": "geonames/DE.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/DE.zip",
+   "sha256": "502cd3e45518e4263db2cca5e7f0e9d71e4e7e3513b60f271dc9a6bd5ccb7a3f",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "gn_FR",
+   "file": "geonames/FR.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/FR.zip",
+   "sha256": "449e2d8ac05776bdd6c25f2066edbdf4c27c685c6289fd03ee6b84ead9fe2308",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "gn_GB",
+   "file": "geonames/GB.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/GB.zip",
+   "sha256": "5c45e0aec21baacf358aa1b3e0ac8c13bb0b4040f0524c93763e883a2231286b",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "gn_IE",
+   "file": "geonames/IE.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/IE.zip",
+   "sha256": "efd49ab104c0566be41a915567ac8f2f9b10d49fc11e669f61cedc973dc0fbe0",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "gn_NL",
+   "file": "geonames/NL.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/NL.zip",
+   "sha256": "301aad8f94b2d5bfe86600c10ef1503a86eb6c6636b7d139cda940f7ad1f1e66",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "gn_UA",
+   "file": "geonames/UA.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/UA.zip",
+   "sha256": "3de91d8d5e9f267d5dfee574d488606ca35e77c6db92b1879c7ca1ba91248e39",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "gn_US",
+   "file": "geonames/US.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/US.zip",
+   "sha256": "15a741aa0b32bd7938fced03b20132a223099bcd72a7d9dd82b6c2a59be9cbf1",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  },
+  {
+   "layer": "ie_parishes",
+   "file": "townlands/civil_parishes-no-geom.csv.zip",
+   "members": [],
+   "url": "https://www.townlands.ie/static/downloads/civil_parishes-no-geom.csv.zip",
+   "sha256": "9d6eaac3f4c1e87de4c02a4d813ed0f450bbe8f50260789f6005eb87a79921d2",
+   "source": "Townlands.ie (© OpenStreetMap contributors)",
+   "licence": "ODbL 1.0",
+   "terms": "https://www.townlands.ie/page/download/"
+  },
+  {
+   "layer": "ie_townlands",
+   "file": "townlands/townlands-no-geom.csv.zip",
+   "members": [],
+   "url": "https://www.townlands.ie/static/downloads/townlands-no-geom.csv.zip",
+   "sha256": "5ed3a878e53814724f0e8ab95b93a0e4a53651311e895b8b22a71978eea604e5",
+   "source": "Townlands.ie (© OpenStreetMap contributors)",
+   "licence": "ODbL 1.0",
+   "terms": "https://www.townlands.ie/page/download/"
+  },
+  {
+   "layer": "towns",
+   "file": "geonames/cities500.zip",
+   "members": [],
+   "url": "https://download.geonames.org/export/dump/cities500.zip",
+   "sha256": "e6ab8a503aef1e656a1231c1ca237987d726aae5092ba2e51f98e047bb194c9b",
+   "source": "GeoNames",
+   "licence": "CC BY 4.0",
+   "terms": "https://www.geonames.org/about.html"
+  }
+ ],
+ "places": [
+  {
+   "id": "wechmar",
+   "name": "Wechmar",
+   "lon": 10.77722,
+   "lat": 50.89362,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1613–1626",
+   "precision": "settlement",
+   "mentions": 3,
+   "people": [
+    "Christoph Bach",
+    "Johannes Bach",
+    "Veit Bach"
+   ],
+   "person_ids": [
+    "christoph-bach",
+    "johannes-bach",
+    "veit-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "veit-bach",
+     "surname": "Bach",
+     "year": null,
+     "event": "residence"
+    },
+    {
+     "person": "johannes-bach",
+     "surname": "Bach",
+     "year": 1626,
+     "event": "residence"
+    },
+    {
+     "person": "christoph-bach",
+     "surname": "Bach",
+     "year": 1613,
+     "event": "birth"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "residence": 2,
+    "birth": 1
+   },
+   "years": [
+    1613,
+    1626
+   ],
+   "sides": [],
+   "generations": [
+    1,
+    2,
+    3
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Wechmar",
+     "Wechmar, Germany"
+    ],
+    "matched": "Wechmar",
+    "geonameid": 2813529,
+    "method": "unique",
+    "confidence": "high",
+    "notes": [
+     "as 'Wechmar, Germany'"
+    ]
+   }
+  },
+  {
+   "id": "arnstadt",
+   "name": "Arnstadt",
+   "lon": 10.95198,
+   "lat": 50.84048,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1661–1703",
+   "precision": "settlement",
+   "mentions": 2,
+   "people": [
+    "Christoph Bach",
+    "Johann Sebastian Bach"
+   ],
+   "person_ids": [
+    "christoph-bach",
+    "johann-sebastian-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "christoph-bach",
+     "surname": "Bach",
+     "year": 1661,
+     "event": "death"
+    },
+    {
+     "person": "johann-sebastian-bach",
+     "surname": "Bach",
+     "year": 1703,
+     "event": "residence"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "death": 1,
+    "residence": 1
+   },
+   "years": [
+    1661,
+    1703
+   ],
+   "sides": [],
+   "generations": [
+    3,
+    5
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Arnstadt, Germany"
+    ],
+    "matched": "Arnstadt",
+    "geonameid": 2955439,
+    "method": "unique",
+    "confidence": "high",
+    "notes": []
+   }
+  },
+  {
+   "id": "eisenach",
+   "name": "Eisenach",
+   "lon": 10.31522,
+   "lat": 50.9807,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1685–1695",
+   "precision": "settlement",
+   "mentions": 2,
+   "people": [
+    "Johann Ambrosius Bach",
+    "Johann Sebastian Bach"
+   ],
+   "person_ids": [
+    "johann-ambrosius-bach",
+    "johann-sebastian-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "johann-ambrosius-bach",
+     "surname": "Bach",
+     "year": 1695,
+     "event": "death"
+    },
+    {
+     "person": "johann-sebastian-bach",
+     "surname": "Bach",
+     "year": 1685,
+     "event": "birth"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "death": 1,
+    "birth": 1
+   },
+   "years": [
+    1685,
+    1695
+   ],
+   "sides": [],
+   "generations": [
+    4,
+    5
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Eisenach, Germany"
+    ],
+    "matched": "Eisenach",
+    "geonameid": 2931574,
+    "method": "family-cluster",
+    "confidence": "low",
+    "notes": [
+     "2 candidates; 1 of the same person's other places lie within 50 km of this one"
+    ]
+   }
+  },
+  {
+   "id": "weimar",
+   "name": "Weimar",
+   "lon": 11.32903,
+   "lat": 50.9803,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1708–1714",
+   "precision": "settlement",
+   "mentions": 2,
+   "people": [
+    "Carl Philipp Emanuel Bach",
+    "Johann Sebastian Bach"
+   ],
+   "person_ids": [
+    "carl-philipp-emanuel-bach",
+    "johann-sebastian-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "johann-sebastian-bach",
+     "surname": "Bach",
+     "year": 1708,
+     "event": "residence"
+    },
+    {
+     "person": "carl-philipp-emanuel-bach",
+     "surname": "Bach",
+     "year": 1714,
+     "event": "birth"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "residence": 1,
+    "birth": 1
+   },
+   "years": [
+    1708,
+    1714
+   ],
+   "sides": [],
+   "generations": [
+    5,
+    6
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Weimar, Germany"
+    ],
+    "matched": "Weimar",
+    "geonameid": 2812482,
+    "method": "family-cluster",
+    "confidence": "low",
+    "notes": [
+     "2 candidates; 1 of the same person's other places lie within 50 km of this one"
+    ]
+   }
+  },
+  {
+   "id": "erfurt",
+   "name": "Erfurt",
+   "lon": 11.03536,
+   "lat": 50.97734,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1645",
+   "precision": "settlement",
+   "mentions": 1,
+   "people": [
+    "Johann Ambrosius Bach"
+   ],
+   "person_ids": [
+    "johann-ambrosius-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "johann-ambrosius-bach",
+     "surname": "Bach",
+     "year": 1645,
+     "event": "birth"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "birth": 1
+   },
+   "years": [
+    1645,
+    1645
+   ],
+   "sides": [],
+   "generations": [
+    4
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Erfurt, Germany"
+    ],
+    "matched": "Erfurt",
+    "geonameid": 2929670,
+    "method": "unique",
+    "confidence": "high",
+    "notes": []
+   }
+  },
+  {
+   "id": "kothen",
+   "name": "Köthen",
+   "lon": 11.97093,
+   "lat": 51.75185,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1717",
+   "precision": "settlement",
+   "mentions": 1,
+   "people": [
+    "Johann Sebastian Bach"
+   ],
+   "person_ids": [
+    "johann-sebastian-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "johann-sebastian-bach",
+     "surname": "Bach",
+     "year": 1717,
+     "event": "residence"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "residence": 1
+   },
+   "years": [
+    1717,
+    1717
+   ],
+   "sides": [],
+   "generations": [
+    5
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Köthen, Germany"
+    ],
+    "matched": "Köthen",
+    "geonameid": 2885237,
+    "method": "override",
+    "confidence": "reviewed",
+    "notes": [
+     "Köthen in Anhalt, seat of the court Bach served from 1717. Four German places have this name."
+    ]
+   }
+  },
+  {
+   "id": "leipzig",
+   "name": "Leipzig",
+   "lon": 12.37129,
+   "lat": 51.33962,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1750",
+   "precision": "settlement",
+   "mentions": 1,
+   "people": [
+    "Johann Sebastian Bach"
+   ],
+   "person_ids": [
+    "johann-sebastian-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "johann-sebastian-bach",
+     "surname": "Bach",
+     "year": 1750,
+     "event": "death"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "death": 1
+   },
+   "years": [
+    1750,
+    1750
+   ],
+   "sides": [],
+   "generations": [
+    5
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Leipzig, Germany"
+    ],
+    "matched": "Leipzig",
+    "geonameid": 2879139,
+    "method": "unique",
+    "confidence": "high",
+    "notes": []
+   }
+  },
+  {
+   "id": "muhlhausen",
+   "name": "Mühlhausen",
+   "lon": 10.45275,
+   "lat": 51.20896,
+   "status": "documented",
+   "grade": "documented",
+   "note": "Bach · 1707",
+   "precision": "settlement",
+   "mentions": 1,
+   "people": [
+    "Johann Sebastian Bach"
+   ],
+   "person_ids": [
+    "johann-sebastian-bach"
+   ],
+   "mention_index": [
+    {
+     "person": "johann-sebastian-bach",
+     "surname": "Bach",
+     "year": 1707,
+     "event": "residence"
+    }
+   ],
+   "surnames": [
+    "Bach"
+   ],
+   "events": {
+    "residence": 1
+   },
+   "years": [
+    1707,
+    1707
+   ],
+   "sides": [],
+   "generations": [
+    5
+   ],
+   "country": "DE",
+   "evidence": [],
+   "geocode": {
+    "queries": [
+     "Mühlhausen, Germany"
+    ],
+    "matched": "Mühlhausen",
+    "geonameid": 2867996,
+    "method": "family-cluster",
+    "confidence": "low",
+    "notes": [
+     "23 candidates; 1 of the same person's other places lie within 50 km of this one"
+    ]
+   }
+  }
+ ],
+ "unresolved": [],
+ "lineage": {
+  "people": {
+   "veit-bach": {
+    "name": "Veit Bach",
+    "surname": "Bach",
+    "sex": "M",
+    "generation": 1
+   },
+   "johannes-bach": {
+    "name": "Johannes Bach",
+    "surname": "Bach",
+    "sex": "M",
+    "generation": 2
+   },
+   "christoph-bach": {
+    "name": "Christoph Bach",
+    "surname": "Bach",
+    "sex": "M",
+    "generation": 3
+   },
+   "johann-ambrosius-bach": {
+    "name": "Johann Ambrosius Bach",
+    "surname": "Bach",
+    "sex": "M",
+    "generation": 4
+   },
+   "johann-sebastian-bach": {
+    "name": "Johann Sebastian Bach",
+    "surname": "Bach",
+    "sex": "M",
+    "generation": 5
+   },
+   "carl-philipp-emanuel-bach": {
+    "name": "Carl Philipp Emanuel Bach",
+    "surname": "Bach",
+    "sex": "M",
+    "generation": 6
+   }
+  },
+  "links": [
+   {
+    "parent": "veit-bach",
+    "child": "johannes-bach",
+    "grade": "probable"
+   },
+   {
+    "parent": "johannes-bach",
+    "child": "christoph-bach",
+    "grade": "documented"
+   },
+   {
+    "parent": "christoph-bach",
+    "child": "johann-ambrosius-bach",
+    "grade": "documented"
+   },
+   {
+    "parent": "johann-ambrosius-bach",
+    "child": "johann-sebastian-bach",
+    "grade": "documented"
+   },
+   {
+    "parent": "johann-sebastian-bach",
+    "child": "carl-philipp-emanuel-bach",
+    "grade": "documented"
+   }
+  ]
+ }
+}

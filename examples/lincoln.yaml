@@ -1,0 +1,21 @@
+# Public history: the places Abraham Lincoln lived before the presidency.
+id: lincoln
+title: The Lincolns move west
+subtitle: Kentucky, Indiana and Illinois, 1806–1861
+caption: >-
+  The homes of Abraham Lincoln before he became president. The birthplace farm lay
+  a few miles from Hodgenville, and the first Illinois farm lay west of Decatur; each
+  is marked at the town. Spencer County, Indiana, is tinted. Arrows show moves, not routes.
+page: letter
+orientation: landscape
+places_files: [data/lincoln-places.json]
+place_overrides:
+  springfield: {placement: S}
+journeys:
+  - {from: hodgenville, to: lincolncity, status: documented}
+  - {from: lincolncity, to: decatur, status: documented}
+  - {from: decatur, to: newsalem, status: documented}
+extent: {places: all, pad: 0.18}
+highlight:
+  - {layer: counties_us, where: {fips: US18147}, label: "Spencer County, Indiana (modern outline)"}
+projection: laea

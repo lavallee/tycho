@@ -1,0 +1,217 @@
+{
+ "format": "genealogy-place-mentions/1",
+ "title": "The Bach family",
+ "privacy": {
+  "living_included": false,
+  "people_excluded": 0
+ },
+ "mentions": [
+  {
+   "person": "veit-bach",
+   "name": "Veit Bach",
+   "surname": "Bach",
+   "generation": 1,
+   "grade": "probable",
+   "event": "residence",
+   "date": "before 1619",
+   "place": "Wechmar"
+  },
+  {
+   "person": "johannes-bach",
+   "name": "Johannes Bach",
+   "surname": "Bach",
+   "generation": 2,
+   "grade": "documented",
+   "event": "residence",
+   "date": "d. 1626",
+   "year": 1626,
+   "place": "Wechmar"
+  },
+  {
+   "person": "christoph-bach",
+   "name": "Christoph Bach",
+   "surname": "Bach",
+   "generation": 3,
+   "grade": "documented",
+   "event": "birth",
+   "date": "1613",
+   "year": 1613,
+   "place": "Wechmar, Germany"
+  },
+  {
+   "person": "christoph-bach",
+   "name": "Christoph Bach",
+   "surname": "Bach",
+   "generation": 3,
+   "grade": "documented",
+   "event": "death",
+   "date": "1661",
+   "year": 1661,
+   "place": "Arnstadt, Germany"
+  },
+  {
+   "person": "johann-ambrosius-bach",
+   "name": "Johann Ambrosius Bach",
+   "surname": "Bach",
+   "generation": 4,
+   "grade": "documented",
+   "event": "birth",
+   "date": "1645",
+   "year": 1645,
+   "place": "Erfurt, Germany"
+  },
+  {
+   "person": "johann-ambrosius-bach",
+   "name": "Johann Ambrosius Bach",
+   "surname": "Bach",
+   "generation": 4,
+   "grade": "documented",
+   "event": "death",
+   "date": "1695",
+   "year": 1695,
+   "place": "Eisenach, Germany"
+  },
+  {
+   "person": "johann-sebastian-bach",
+   "name": "Johann Sebastian Bach",
+   "surname": "Bach",
+   "generation": 5,
+   "grade": "documented",
+   "event": "birth",
+   "date": "1685",
+   "year": 1685,
+   "place": "Eisenach, Germany"
+  },
+  {
+   "person": "johann-sebastian-bach",
+   "name": "Johann Sebastian Bach",
+   "surname": "Bach",
+   "generation": 5,
+   "grade": "documented",
+   "event": "residence",
+   "date": "1703",
+   "year": 1703,
+   "place": "Arnstadt, Germany"
+  },
+  {
+   "person": "johann-sebastian-bach",
+   "name": "Johann Sebastian Bach",
+   "surname": "Bach",
+   "generation": 5,
+   "grade": "documented",
+   "event": "residence",
+   "date": "1707",
+   "year": 1707,
+   "place": "Mühlhausen, Germany"
+  },
+  {
+   "person": "johann-sebastian-bach",
+   "name": "Johann Sebastian Bach",
+   "surname": "Bach",
+   "generation": 5,
+   "grade": "documented",
+   "event": "residence",
+   "date": "1708",
+   "year": 1708,
+   "place": "Weimar, Germany"
+  },
+  {
+   "person": "johann-sebastian-bach",
+   "name": "Johann Sebastian Bach",
+   "surname": "Bach",
+   "generation": 5,
+   "grade": "documented",
+   "event": "residence",
+   "date": "1717",
+   "year": 1717,
+   "place": "Köthen, Germany"
+  },
+  {
+   "person": "johann-sebastian-bach",
+   "name": "Johann Sebastian Bach",
+   "surname": "Bach",
+   "generation": 5,
+   "grade": "documented",
+   "event": "death",
+   "date": "1750",
+   "year": 1750,
+   "place": "Leipzig, Germany"
+  },
+  {
+   "person": "carl-philipp-emanuel-bach",
+   "name": "Carl Philipp Emanuel Bach",
+   "surname": "Bach",
+   "generation": 6,
+   "grade": "documented",
+   "event": "birth",
+   "date": "1714",
+   "year": 1714,
+   "place": "Weimar, Germany"
+  }
+ ],
+ "people": {
+  "veit-bach": {
+   "name": "Veit Bach",
+   "surname": "Bach",
+   "sex": "M",
+   "generation": 1
+  },
+  "johannes-bach": {
+   "name": "Johannes Bach",
+   "surname": "Bach",
+   "sex": "M",
+   "generation": 2
+  },
+  "christoph-bach": {
+   "name": "Christoph Bach",
+   "surname": "Bach",
+   "sex": "M",
+   "generation": 3
+  },
+  "johann-ambrosius-bach": {
+   "name": "Johann Ambrosius Bach",
+   "surname": "Bach",
+   "sex": "M",
+   "generation": 4
+  },
+  "johann-sebastian-bach": {
+   "name": "Johann Sebastian Bach",
+   "surname": "Bach",
+   "sex": "M",
+   "generation": 5
+  },
+  "carl-philipp-emanuel-bach": {
+   "name": "Carl Philipp Emanuel Bach",
+   "surname": "Bach",
+   "sex": "M",
+   "generation": 6
+  }
+ },
+ "links": [
+  {
+   "parent": "veit-bach",
+   "child": "johannes-bach",
+   "grade": "probable"
+  },
+  {
+   "parent": "johannes-bach",
+   "child": "christoph-bach",
+   "grade": "documented"
+  },
+  {
+   "parent": "christoph-bach",
+   "child": "johann-ambrosius-bach",
+   "grade": "documented"
+  },
+  {
+   "parent": "johann-ambrosius-bach",
+   "child": "johann-sebastian-bach",
+   "grade": "documented"
+  },
+  {
+   "parent": "johann-sebastian-bach",
+   "child": "carl-philipp-emanuel-bach",
+   "grade": "documented"
+  }
+ ]
+}

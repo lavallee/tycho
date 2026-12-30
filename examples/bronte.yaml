@@ -1,0 +1,19 @@
+# Public history: the Brontë family in the West Riding of Yorkshire.
+id: bronte
+title: The Brontës in the West Riding
+subtitle: Hartshead, Thornton and Haworth, 1811–1861
+caption: >-
+  Patrick Brontë’s parishes, his daughters’ school at Mirfield, and the home of Charlotte’s
+  friend Ellen Nussey. Each marker is a settlement reference point, not a
+  house. Present-day towns are shown only to help a reader find the places today.
+page: letter
+orientation: landscape
+places:
+  - {id: haworth, name: Haworth, lon: -1.948, lat: 53.829, note: "parsonage, 1820–1861"}
+  - {id: thornton, name: Thornton, lon: -1.852, lat: 53.790, note: "four children b. 1816–1820"}
+  - {id: hartshead, name: Hartshead, lon: -1.722, lat: 53.699, note: "curacy, 1811–1815"}
+  - {id: mirfield, name: Mirfield, lon: -1.696, lat: 53.673, role: secondary, note: "Roe Head school, 1831"}
+  - {id: birstall, name: Birstall, lon: -1.661, lat: 53.731, role: secondary, note: "home of Ellen Nussey"}
+extent: {places: all, pad: 0.45}
+focus: {places: all, pad_pt: 34}
+projection: laea

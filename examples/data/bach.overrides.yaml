@@ -1,0 +1,5 @@
+# Reviewed fixes for `tycho geocode`. Each key is the place exactly as the record
+# names it; each fix says why.
+"Köthen, Germany":
+  geonameid: 2885237
+  note: "Köthen in Anhalt, seat of the court Bach served from 1717. Four German places have this name."

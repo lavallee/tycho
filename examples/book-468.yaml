@@ -1,0 +1,15 @@
+# A map for a book page: 468 pt (6.5 in) wide, no title or credits on the sheet.
+# The book's own caption carries those. See "Maps for a book" in the README.
+id: book-468
+page: {width: 468pt, height: 330pt}
+furniture: figure
+places_files: [data/lincoln-places.json]
+place_overrides:
+  springfield: {placement: S}
+journeys:
+  - {from: hodgenville, to: lincolncity, status: documented}
+  - {from: lincolncity, to: decatur, status: documented}
+  - {from: decatur, to: newsalem, status: documented}
+extent: {places: all, pad: 0.16}
+projection: laea
+theme_overrides: {paper: "#ffffff"}

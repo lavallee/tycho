@@ -1,0 +1,27 @@
+# A FICTIONAL family, used to exercise every feature: sub-labels with dates,
+# focus and secondary places, all three evidence statuses, schematic moves,
+# a numbered key, and the focus wash. No real person is described.
+id: illustrative
+title: The Tregarrow family in west Cornwall (illustrative)
+subtitle: A fictional example of a focused family-history map
+caption: >-
+  Fictional example. Filled markers are places recorded in a source; hollow
+  markers are reported; dashed markers are candidates. Arrows are schematic moves,
+  not routes travelled. Numbers refer to the key.
+page: letter
+orientation: portrait
+places:
+  - {id: zen, name: Zennor, lon: -5.566, lat: 50.191, note: "bapt. 1761 · m. 1784"}
+  - {id: stj, name: St Just, lon: -5.681, lat: 50.124, note: "b. 1787"}
+  - {id: mou, name: Mousehole, lon: -5.539, lat: 50.083, note: "m. 1811", status: reported}
+  - {id: mul, name: Mullion, lon: -5.242, lat: 50.027, status: candidate, note: "res. c. 1815?"}
+  - {id: hel, name: Helston, lon: -5.270, lat: 50.103, note: "d. 1840"}
+  - {id: tru, name: Truro, lon: -5.054, lat: 50.265, role: secondary, placement: key, note: "probate copy, 1841"}
+  - {id: fal, name: Falmouth, lon: -5.071, lat: 50.154, role: secondary, placement: key, note: "packet-ship crew list, 1820"}
+  - {id: red, name: Redruth, lon: -5.224, lat: 50.233, role: secondary, symbol: square, note: "brother’s family"}
+journeys:
+  - {from: zen, to: stj, status: documented}
+  - {from: stj, to: mou, status: reported}
+  - {from: mou, to: hel, status: candidate}
+extent: {places: all, pad: 0.18}
+focus: {places: [zen, stj, mou, mul, hel], pad_pt: 30}

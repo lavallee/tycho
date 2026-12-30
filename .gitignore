@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+out/
+# Fetched data and derived caches; only data/sources.lock.json is committed.
+data/*
+!data/sources.lock.json

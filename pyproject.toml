@@ -1,0 +1,34 @@
+[project]
+name = "tycho"
+version = "0.1.0"
+description = "Print-quality maps for family history: focused, honest, vector PDF."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Marc Lavallee" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "imagecodecs>=2026.11.11",
+    "numpy>=2.5.5",
+    "pycairo>=1.29.2",
+    "pyproj>=3.8.0",
+    "pyshp>=3.2.0",
+    "pyyaml>=6.0.5",
+    "shapely>=2.2.0",
+    "tifffile>=2026.12.12",
+    "uharfbuzz>=0.57.0",
+]
+
+[project.scripts]
+tycho = "tycho.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
