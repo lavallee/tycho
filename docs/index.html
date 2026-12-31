@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>tycho · Print-quality maps for family history</title>
+<meta name="description" content="Print-quality maps for family history, from a short YAML file.">
+<meta property="og:title" content="tycho · Print-quality maps for family history">
+<meta property="og:description" content="Describe a map in a short YAML file and render a focused, honest vector PDF with PNG, SVG, CMYK, and an independent label audit.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="admiralty-oss.css">
+<style>
+  .adm-cmdbar { max-width: 100%; overflow: hidden; }
+  .adm-cmdbar code { overflow-x: auto; min-width: 0; }
+  .adm-copy-btn { flex-shrink: 0; }
+  .adm-shot { width: 100%; height: auto; border-radius: 3px; border: 1px solid var(--rule-d); background: #fff; }
+  .adm-caption { margin: 12px 0 0; font-size: 14px; color: var(--mist); max-width: 72ch; }
+  .adm-codeblock { background: var(--code-bg); color: var(--code-fg); border: 1px solid var(--code-border); border-radius: var(--radius); padding: 16px 18px; overflow-x: auto; font: 400 13.5px/1.55 var(--data); margin: 16px 0; }
+  .adm-prose { max-width: 68ch; color: var(--muted); margin: 0 0 16px; }
+</style>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5KKW832H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- lf:head -->
+<link rel="icon" type="image/svg+xml" href="lf/favicon.svg">
+<meta property="og:image" content="https://lavallee.github.io/tycho/lf/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lavallee.github.io/tycho/lf/card.png">
+<link rel="stylesheet" href="lf/lyra-shell.css">
+<script src="lf/lyra-shell.js"></script>
+<!-- /lf:head -->
+</head>
+<body>
+<!-- lf:header -->
+<header class="lf-bar">
+  <div class="lf-wrap">
+   <nav class="lf-nav" aria-label="Primary">
+    <div class="lf-id"><a class="lf-brand" href="index.html"><img src="lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">tycho</span></a> <span class="lf-ver">v0.1.0</span></div>
+    <div class="lf-links">
+      <a href="index.html#quickstart">Quickstart</a>
+      <a href="index.html#gallery">Demo</a>
+      <a href="index.html#guide">Guide</a>
+      <a href="index.html#compare">Compare</a>
+      <a href="https://github.com/lavallee/tycho">GitHub</a>
+    </div>
+    <button type="button" class="lf-theme" aria-label="Switch between light and dark">Dark</button>
+   </nav>
+  </div>
+</header>
+<!-- /lf:header -->
+
+<div class="adm-hero-band">
+  <div class="adm-wrap">
+    <section class="adm-hero">
+      <h1>Print-quality maps for family history.</h1>
+      <p class="adm-lede">
+        Describe a map in a short YAML file. Tycho renders a vector PDF — with optional PNG, SVG,
+        CMYK, offline geocoding, and an audit file that checks every label.
+      </p>
+
+      <div class="adm-cta-row">
+        <div class="adm-cmdbar"><code><span class="adm-prompt" aria-hidden="true">$ </span><span data-cmd>git clone https://github.com/lavallee/tycho &amp;&amp; cd tycho &amp;&amp; uv sync &amp;&amp; uv run tycho fetch</span></code><button type="button" class="adm-copy-btn">Copy</button></div>
+        <a class="adm-btn-primary" href="#quickstart">Render your first map</a>
+        <a class="adm-btn-ghost" href="https://github.com/lavallee/tycho/blob/main/docs/interchange.md">Interchange format</a>
+      </div>
+
+      <div class="adm-panel" id="gallery">
+        <div class="adm-panel-bar">
+          <div class="adm-tabs" role="tablist" aria-label="Example maps rendered by Tycho">
+            <button type="button" class="adm-tab" role="tab" aria-selected="true" data-src="gallery/bronte.png" data-alt="The Brontës in the West Riding of Yorkshire" data-cap="The Brontës in the West Riding (examples/bronte.yaml) — family places in focus, quieter modern background, LAEA projection.">Brontës</button>
+            <button type="button" class="adm-tab" role="tab" aria-selected="false" data-src="gallery/lincoln.png" data-alt="Abraham Lincoln's homes" data-cap="Abraham Lincoln's homes (examples/lincoln.yaml) — shared places file with regional context and locator inset.">Lincoln</button>
+            <button type="button" class="adm-tab" role="tab" aria-selected="false" data-src="gallery/atlantic.png" data-alt="Four Atlantic crossings" data-cap="Four Atlantic crossings (examples/atlantic.yaml) — schematic journeys with magnified detail panels for crowded regions.">Atlantic</button>
+            <button type="button" class="adm-tab" role="tab" aria-selected="false" data-src="gallery/bach.png" data-alt="Six generations of Bachs on a 6x9 page" data-cap="Six generations of Bachs on a 6×9 page (examples/bach.yaml) — numbered lineage arcs from offline geocoded mentions.">Bachs</button>
+            <button type="button" class="adm-tab" role="tab" aria-selected="false" data-src="gallery/illustrative.png" data-alt="A fictional family in Cornwall" data-cap="A fictional family in Cornwall (examples/illustrative.yaml) — documented, reported, and candidate symbols that survive greyscale printing.">Cornwall</button>
+            <button type="button" class="adm-tab" role="tab" aria-selected="false" data-src="gallery/book-468.png" data-alt="A 468 pt wide figure map for a book page" data-cap="Book figure at 468 pt (examples/book-468.yaml) — furniture: figure layout sized to drop straight into an Aldus book page.">Book figure</button>
+          </div>
+          <span class="adm-muted">uv run tycho render examples/*.yaml --strict</span>
+        </div>
+        <div class="adm-panel-body">
+          <img id="tycho-shot" class="adm-shot" src="gallery/bronte.png" alt="The Brontës in the West Riding of Yorkshire">
+          <p id="tycho-cap" class="adm-caption">
+            The Brontës in the West Riding (<code>examples/bronte.yaml</code>) — family places in focus, quieter modern background, LAEA projection.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<main class="adm-main">
+  <section class="adm-section" id="quickstart">
+    <div class="adm-wrap">
+      <h2>Quick start</h2>
+      <p class="adm-section-lead">
+        Requires <a href="https://docs.astral.sh/uv/">uv</a> (Python 3.13+), Cairo headers (<code>libcairo2-dev</code>), and a C compiler. Tested on Linux; rendering itself is offline.
+      </p>
+<pre class="adm-codeblock">git clone https://github.com/lavallee/tycho
+cd tycho
+uv sync
+uv run tycho fetch                               # base map data (~77 MB)
+uv run tycho render examples/bronte.yaml -o out  # writes .pdf, .png, .audit.json</pre>
+      <p class="adm-prose">
+        Add optional downloads when you want finer detail: <code>tycho fetch detail</code> for full-resolution coastlines,
+        <code>tycho fetch local examples/bronte.yaml</code> for Copernicus hills and OpenStreetMap rivers, and
+        <code>tycho fetch gazetteer</code> for offline place-name geocoding. Pass <code>--strict</code> to fail on overlapping
+        or clipped labels.
+      </p>
+<pre class="adm-codeblock">id: bronte
+title: The Brontës in the West Riding
+page: letter
+orientation: landscape
+places:
+  - {id: haworth, name: Haworth, lon: -1.948, lat: 53.829, note: "parsonage, 1820–1861"}
+  - {id: thornton, name: Thornton, lon: -1.852, lat: 53.790, note: "four children b. 1816–1820"}
+  - {id: mirfield, name: Mirfield, lon: -1.696, lat: 53.673, role: secondary}
+extent: {places: all, pad: 0.45}
+focus: {places: all, pad_pt: 34}</pre>
+    </div>
+  </section>
+
+  <section class="adm-section" id="guide">
+    <div class="adm-wrap">
+      <h2>Built for honest family-history cartography</h2>
+      <p class="adm-section-lead">
+        Every visual cue is designed to stay legible in print and survive greyscale reproduction.
+      </p>
+      <ul class="adm-rows">
+        <li class="adm-row">
+          <h3>Evidence-encoded symbols</h3>
+          <p><code>status</code> distinguishes <code>documented</code> (filled), <code>reported</code> (hollow), and <code>candidate</code> (dashed) by shape. Approximate precisions (<code>parish</code>, <code>county</code>) draw a pale halo.</p>
+        </li>
+        <li class="adm-row">
+          <h3>Offline geocoding &amp; lineages</h3>
+          <p><code>tycho geocode</code> resolves place mentions from right to left (country to village), preferring locations near the family's other places and listing unresolved names instead of guessing. Reads output from <a href="https://lavallee.github.io/flip-genealogy/">flip-genealogy</a>.</p>
+        </li>
+        <li class="adm-row">
+          <h3>Sized for books</h3>
+          <p><code>furniture: figure</code> emits a clean vector PDF at the exact print width (such as 468 pt or 225 pt for <a href="https://lavallee.github.io/aldus/">aldus</a>) so typography stays true to size. <code>-f cmyk</code> outputs black-ink text with paper as zero ink.</p>
+        </li>
+        <li class="adm-row">
+          <h3>Independent audit receipt</h3>
+          <p>Every render writes <code>&lt;id&gt;.audit.json</code> checking label overlap, clipping, minimum type size, projection, scale, credit lines, and the SHA-256 hash and licence of each base-map file.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="adm-section" id="compare">
+    <div class="adm-wrap">
+      <h2>Why Tycho instead of a GIS or screenshot</h2>
+      <p class="adm-section-lead">
+        Reproducible vector print maps from plain YAML, without clicking through a desktop GIS for every revision.
+      </p>
+      <div class="adm-table-wrap">
+        <table class="adm-table">
+          <thead>
+            <tr>
+              <th>Approach</th>
+              <th>Output quality</th>
+              <th>Evidence &amp; provenance</th>
+              <th>Reproducibility</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>tycho</strong></td>
+              <td>Vector PDF (plus PNG/SVG/CMYK) sized to exact print dimensions</td>
+              <td>Shape-coded certainty, approximate halos, hashed data sources, audit JSON</td>
+              <td>Short YAML spec re-rendered in one command with <code>--strict</code></td>
+            </tr>
+            <tr>
+              <td>QGIS / ArcGIS</td>
+              <td>Full cartographic control</td>
+              <td>Manual styling and attribution tracking</td>
+              <td>Project files and manual print-layout tuning</td>
+            </tr>
+            <tr>
+              <td>Web map screenshots</td>
+              <td>Low-DPI raster cluttered with modern roads and POIs</td>
+              <td>None</td>
+              <td>Manual recapture on every edit</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="adm-source">
+        <strong>Data &amp; limits:</strong> Town names and borders are modern (supply your own GeoJSON for historical borders).
+        No GEDCOM reader; lineage maps follow one parent per generation. Code is MIT; map data sources carry their own licences in
+        <a href="https://github.com/lavallee/tycho/blob/main/NOTICE.md">NOTICE.md</a>.
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- lf:footer -->
+<footer class="lf-foot">
+ <div class="lf-wrap">
+  <div class="lf-foot-top">
+   <a class="lf-brand lf-id" href="https://lyra-forge.com/open-source/"><img src="lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">Lyra Forge open source</span></a>
+   <div class="lf-project"><a href="https://github.com/lavallee/tycho">Source</a><a href="https://github.com/lavallee/tycho/blob/main/LICENSE">MIT license</a></div>
+  </div>
+  <nav class="lf-family" aria-label="Lyra Forge open-source tools">
+   <div><h2>Collaborate</h2><ul><li><a href="https://lavallee.github.io/toucan/">toucan</a></li><li><a href="https://lavallee.github.io/leyline/">leyline</a></li><li><a href="https://lavallee.github.io/artoo/">artoo</a></li><li><a href="https://lavallee.github.io/vizier/">vizier</a></li><li><a href="https://lavallee.github.io/des/">des</a></li><li><a href="https://lavallee.github.io/copycat/">copycat</a></li></ul></div>
+   <div><h2>Research &amp; data</h2><ul><li><a href="https://lavallee.github.io/flip/">flip</a></li><li><a href="https://lavallee.github.io/stringer/">stringer</a></li><li><a href="https://lavallee.github.io/flip-genealogy/">flip-genealogy</a></li><li><a href="https://lavallee.github.io/aldus/">aldus</a></li><li><a href="https://lavallee.github.io/tycho/" aria-current="page">tycho</a></li><li><a href="https://kickstand.fyi/">kickstand</a></li></ul></div>
+   <div><h2>Work &amp; knowledge</h2><ul><li><a href="https://lavallee.github.io/daymark/">daymark</a></li><li><a href="https://lavallee.github.io/eno/">eno</a></li></ul></div>
+   <div><h2>Agent skills</h2><ul><li><a href="https://lavallee.github.io/spindle/">spindle</a></li><li><a href="https://lavallee.github.io/yoinker/">yoinker</a></li></ul></div>
+   <div><h2>Infrastructure</h2><ul><li><a href="https://lavallee.github.io/somm/">somm</a></li><li><a href="https://lavallee.github.io/gipper/">gipper</a></li><li><a href="https://lavallee.github.io/milton/">milton</a></li><li><a href="https://lavallee.github.io/chip/">chip</a></li></ul></div>
+  </nav>
+  <div class="lf-foot-meta"><span>tycho is made by <a href="https://lavallee.github.io/">Marc Lavallee</a> at <a href="https://lyra-forge.com/">Lyra Forge</a>.</span><a href="https://github.com/lyra-forge/marketplace">Plugins for Claude Code and Codex</a></div>
+ </div>
+</footer>
+<!-- /lf:footer -->
+<script>
+document.querySelectorAll('.adm-copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const cmd = btn.closest('.adm-cmdbar')?.querySelector('[data-cmd]')?.textContent?.trim();
+    if (!cmd) return;
+    navigator.clipboard?.writeText(cmd).then(() => {
+      const old = btn.textContent;
+      btn.textContent = 'Copied';
+      setTimeout(() => { btn.textContent = old; }, 1400);
+    });
+  });
+});
+const shot = document.getElementById('tycho-shot');
+const cap = document.getElementById('tycho-cap');
+document.querySelectorAll('.adm-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.adm-tab').forEach(t => t.setAttribute('aria-selected', 'false'));
+    tab.setAttribute('aria-selected', 'true');
+    shot.src = tab.dataset.src;
+    shot.alt = tab.dataset.alt;
+    cap.textContent = tab.dataset.cap;
+  });
+});
+</script>
+</body>
+</html>
